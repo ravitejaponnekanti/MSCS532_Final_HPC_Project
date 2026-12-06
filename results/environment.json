@@ -1,0 +1,27 @@
+{
+  "python": "3.14.3 (main, Mar 10 2026, 18:14:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "logical_cpus": 12,
+  "sizes": [
+    1000,
+    10000,
+    100000
+  ],
+  "queries": [
+    1,
+    10,
+    100
+  ],
+  "repeats": 5,
+  "seed": 532,
+  "gc_enabled": true,
+  "memory_passes": 1,
+  "timing_scope": "full batch including setup; excludes dataset generation and correctness checks",
+  "memory_scope": "incremental traced Python allocations; excludes input records; not RSS",
+  "source_sha256": {
+    "lookup.py": "9242b1f0c0918060358d53ac6f65299f9c428afc7e78998aa1d2bbcb2c83ebe4",
+    "test_lookup.py": "977fabe7a2a8cd42e6fb69f6a54e962e916b92ce63785024a8373bbc956504fe",
+    "benchmark.py": "d7b11df5e58de20a6d37fb8e3f4b42b55688bb9998168d14c3239c1af9130947"
+  }
+}

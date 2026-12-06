@@ -1,0 +1,16 @@
+test_build_counts (test_lookup.LookupTests.test_build_counts) ... ok
+test_empty_queries_skip_setup (test_lookup.LookupTests.test_empty_queries_skip_setup) ... ok
+test_empty_records (test_lookup.LookupTests.test_empty_records) ... ok
+test_example_and_strict_boundary (test_lookup.LookupTests.test_example_and_strict_boundary) ... ok
+test_input_iterators_and_no_mutation (test_lookup.LookupTests.test_input_iterators_and_no_mutation) ... ok
+test_invalid_queries_and_record_types (test_lookup.LookupTests.test_invalid_queries_and_record_types) ... ok
+test_invalid_record_values (test_lookup.LookupTests.test_invalid_record_values) ... ok
+test_large_equal_mass_stress (test_lookup.LookupTests.test_large_equal_mass_stress) ... ok
+test_random_queries_against_scan (test_lookup.LookupTests.test_random_queries_against_scan) ... ok
+test_single_record (test_lookup.LookupTests.test_single_record) ... ok
+test_snapshot_requires_explicit_rebuild (test_lookup.LookupTests.test_snapshot_requires_explicit_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.088s
+
+OK

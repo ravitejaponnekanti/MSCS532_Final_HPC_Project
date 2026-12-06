@@ -1,0 +1,5 @@
+threshold= 0 -> Particle(particle_id=0, mass_units=10)
+threshold=10 -> Particle(particle_id=1, mass_units=20)
+threshold=20 -> Particle(particle_id=3, mass_units=40)
+threshold=40 -> None
+Same answers; baseline builds 4 indexes, optimized builds 1.
